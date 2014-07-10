@@ -1,0 +1,7 @@
+Máy hàn CO2 ( hay còn gọi là Máy hàn MAG ) được cung cấp bởi Nam Vượng . May han co2 này có kích thước nhỏ gọn giúp hàn tôn có độ dày mỏng và trung bình, thích hợp cho hàn thép.
+
+Máy hàn co2 là loại thiết bị hàn đem lại hiệu xuất cao, khi hàn ít gây bắn tia hàn và biến dạng phôi. Loại máy hàn này có thể điều khiển bằng bản điều khiển lẫn điều khiển từ xa, nên mang lại sự thuận tiện khi sử dụng cao hơn hẵn các dòng khác trong cùng chức năng.
+
+**[May han co2](http://vinanamco.com/the-loai/may-han-co2/mag-8.html)** tiếp tục kiếm điểm từ người dùng bằng kích thước, sự nhỏ gọn của nó làm hài lòng mọi người sử dụng, chỉ với một không gian nhỏ bạn cũng có thể sử dụng một cách thuận tiện. và tiếp tục là tin vui cho những người mới biết dùng máy hàn, máy hàn co2 có cơ chế thiết lập chế độ vận hành đơn giản và an toàn, vì vậy bạn có thể yên tâm khi dùng, chi tiết về những bảng thiết lập sẻ đi kèm sản phẩm, hoặc bạn có thể liên hệ với công ty để hỗ trợ kĩ thuật .
+
+Dòng [máy hàn](http://vinanamco.com/) này không hề gây ảnh hưởng đến sức khỏe của người sử dụng, nhờ những tiến bộ trong công nghệ nên dòng may han co2 được thợ hàn khắp nơi trên thế giới tin tưởng sử dụng, tuy nhiên bạn cần lưu ý đến việc sử dụng ở khu vực kín và có thể gây thiếu oxy.
