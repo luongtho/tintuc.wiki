@@ -2,7 +2,8 @@ Gói cước D1 Vinaphone là gói cước 3g 1 ngày được rất nhiều thu
 
 Cách hủy gói cước D1 Vinaphone 1 ngày:
 Để hủy gói cước D1 Vinaphone rất đơn giản, bạn chỉ cần nhấc máy lên và soạn tin theo cú pháp: HUY D1 gửi 888
-Như vậy là quý khách đã hủy thành công gói cước D1 của nhà mạng Vinaphone cung cấp và sau đó có thể tiếp tục đăng ký sử dụng các gói cước lớn hơn và hấp dẫn hơn.
+Như vậy là quý khách đã hủy thành công [dịch vụ 3g vinaphone](http://4gvinaphone.com.vn/cach-dang-ky-3g-vinaphone.html) gói cước D1 của nhà mạng Vinaphone cung cấp và sau đó có thể tiếp tục đăng ký sử dụng các gói cước lớn hơn và hấp dẫn hơn. Xem thêm: [hủy gói max vinaphone](http://dichvumobile.vn/cach-huy-dich-vu-3g-goi-max-cua-vinaphone.html)
 Để tìm hiểu thêm thông tin về các gói cước 3G khuyến mãi của Vinaphone khác đang được triển khai như: MAX, M120, MAX100, MAX200,… hoặc bất kỳ gói cước nào, quý khách hãy truy cập trang web Dichvumobile.vn để tìm hiểu thông tin bạn nhé.
 Nếu sau một thời gian sử dụng, quý khách lại muốn tiếp tục muốn quay trở lại sử dụng gói dịch vụ D1 Vinaphone, quý khách vui lòng soạn tin theo cú pháp đăng ký 3G 1 ngày D1 Vinaphone sau: D1 ON gửi 888
 Với 5000đ/1 lần đăng ký là quý khách đã có ngay trong tài khoản của mình 1GB data dung lượng cao dùng để truy cập internet, thật hấp dẫn phải không? Vậy còn băn khoăn gì nữa mà bạn không nhấc máy và đăng ký D1 Vinaphone ngay thôi.
+Xem thêm: [sim 3g gia re](http://sim3gvivu.com/)
