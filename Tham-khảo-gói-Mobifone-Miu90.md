@@ -1,7 +1,9 @@
-Hi mọi người mình làm bên nhà mạng Mobifone hôm nay mình sẽ giới thiệu cho các bạn[Gói cước Miu90 Mobofone](Gói cước Miu90 MobiFone)
+Hi mọi người mình làm bên nhà mạng Mobifone hôm nay mình sẽ giới thiệu cho các bạn [Gói cước Miu90 Mobofone](Gói cước Miu90 MobiFone) một gói cước đang được nhiều người ưu chuộng.Khi đến với nhà mạng Mobifone bạn sẽ được tư vấn nhiệt tình khi gọi [sdt tổng đài Mobifone](http://www.mobifone.pro.vn/2016/09/so-tong-dai-mobifone.html) 
 Là một gói 3G khá phổ biến của Mobifone, MIU90 luôn là lựa chọn của đông đảo người dùng để đọc báo, nghe nhạc, tra cứu thông tin hay lướt Facebook mọi lúc, mọi mơi trong suốt 30 ngày với chi phí cố định chỉ 90.000đ/lần đăng ký. Như vậy, bình quân chỉ với 3.000đ mỗi ngày, bạn sẽ được thỏa thích khám phá những tiện ích tuyệt vời trên dế yêu của mình thông qua 3G Mobifone. Quá ưu đãi đúng không nào? Cùng tìm hiểu và tham gia sử dụng ngay gói cước này bạn nhé!
 Thông tin về gói 3G trọn gói MIU90 Mobifone
 - Phạm vi triển khai: Trên toàn quốc.
+
+-Được dùng thử [gói khuyến mãi 8P Mobifone](http://dangky3gmobifone.net/dang-ky-goi-cuoc-8p-mobifone/)
 
 - Đối tượng tham gia: Tất cả các thuê bao Mobifone bao gồm cả trả trước và trả sau đang hoạt động bình thường trên mạng.
 
@@ -9,7 +11,7 @@ Thông tin về gói 3G trọn gói MIU90 Mobifone
 
 - Thời hạn sử dụng: 30 ngày kể từ thời điểm đăng ký và gói cước được tự động gia hạn sau mỗi chu kỳ.
 
-
+-Dễ dàng trong việc [Kiểm tra thông tin thuê bao Mobifone](http://4gmobifone.vn/cach-kiem-tra-thong-tin-thue-bao-mobifone.html)
 Để được trải nghiệm dịch vụ internet trên di động trọn gói thông qua gói cước MIU90 Mobifone, khách hàng vui lòng thực hiện đăng ký theo cú pháp sau:
 
 Soạn tin: DKV MIU90 gửi 9084. 
